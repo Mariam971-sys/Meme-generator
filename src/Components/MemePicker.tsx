@@ -1,8 +1,4 @@
-type Props = {
-  onSelect: (image: string) => void;
-};
-
-function MemePicker({ onSelect }: Props) {
+function MemePicker({ onSelect }) {
   const memes = [
     "/meme1.png",
     "/meme2.png",
@@ -11,13 +7,14 @@ function MemePicker({ onSelect }: Props) {
 
   return (
     <div>
-      <h2>Dooro Meme</h2>
+      <h2>Välj Meme</h2>
 
       {memes.map((meme) => (
         <img
           key={meme}
           src={meme}
-          width="200"
+          alt="meme"
+          width={200}
           onClick={() => onSelect(meme)}
           style={{
             cursor: "pointer",
