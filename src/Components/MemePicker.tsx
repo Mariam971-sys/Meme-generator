@@ -1,4 +1,8 @@
-function MemePicker({ onSelect }) {
+type Props = {
+  onSelect: (image: string) => void;
+};
+
+function MemePicker({ onSelect }: Props) {
   const memes = [
     "/meme1.png",
     "/meme2.png",
